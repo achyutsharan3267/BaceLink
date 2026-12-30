@@ -14,7 +14,7 @@ export const group: { name: string, link: string, imageUrl: string,description:s
   {
     "name": "Raja Vidya (Mataji only)",
     "link": "https://chat.whatsapp.com/GVz8LFBExDl9HNkq7kJB7f",
-    "imageUrl": "https://cdn.quicksell.co/-MlBEkvUoxGbM94EUdk7/products/-Mn4vp1a5TAWFx3SJ_K0.jpg",
+    "imageUrl": "https://media-del2-2.cdn.whatsapp.net/v/t61.24694-24/534428665_905165922465686_5593275363830001176_n.jpg?ccb=11-4&oh=01_Q5Aa6QE5HojADaJb-GLQCoDLsihdzdIh31yaaIruFWjbwKWZog&oe=6B41CCEA&_nc_sid=5e03e0&_nc_cat=100",
     "description": "Raja Vidya (The King of Knowledge) presents one of the most important teachings found in the Bhagavad Gita — the knowledge of the self and the Supreme. This book focuses on understanding the highest form of wisdom and spiritual knowledge that leads to liberation. It provides the reader with powerful insights into the nature of the soul and its connection to the divine. Ideal for seekers of deeper spiritual wisdom and those wanting to gain clarity on the path to enlightenment."
   }
 ];
