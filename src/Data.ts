@@ -8,7 +8,7 @@ export const group: { name: string, link: string, imageUrl: string,description:s
   {
     "name": "Raja Vidya (Prabhu ji only)",
     "link": "https://chat.whatsapp.com/EqTHFm4KRstK7AFYxgfiIK",
-    "imageUrl": "https://m.media-amazon.com/images/I/51S5kJfO9kL._AC_UF1000,1000_QL80_.jpg",
+    "imageUrl": "https://media-del2-2.cdn.whatsapp.net/v/t61.24694-24/720611068_1389223353389878_4728510389596602742_n.jpg?ccb=11-4&oh=01_Q5Aa6QGB8wNFJ_xEu8Iy15vuwjei9UGSCGD-ZnLCLIy67KnOHQ&oe=6B41CFB3&_nc_sid=5e03e0&_nc_cat=109",
     "description": "Krishna Ki Aur explores the rich and vibrant narrative of Lord Krishna’s life and his influence on humanity. The book delves into Krishna’s divine qualities, his timeless wisdom, and the unique teachings that have inspired countless generations. Through its pages, readers are invited to journey into the heart of Krishna's philosophy and the profound lessons he imparts on love, duty, and devotion."
   },
   {
